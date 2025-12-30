@@ -1,0 +1,876 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Complete responsive tour and travel agency website design</title>
+
+    <link rel="stylesheet" href="https://unpkg.com/swiper/swiper-bundle.min.css" />
+    <link rel="icon" href="images/p-2.jpg">
+
+    <!-- font awesome cdn link  -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
+    <!-- wow js -->
+    <link rel="stylesheet" href="css/animate.css">
+    <link rel="stylesheet" href="css/lightbox.css">
+    <!-- owl crouse css file  -->
+    <link rel="stylesheet" href="css/owl.carousel.min.css">
+    <link rel="stylesheet" href="css/owl.theme.default.min.css">
+    <link rel="stylesheet" href="css/fakeLoader.min.css">
+    <!-- scroling aos.css -->
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+
+    <!-- custom css file link  -->
+    <link rel="stylesheet" href="css/style.css">
+
+</head>
+<body>
+    
+<!-- header section starts  -->
+
+<header class="wow fadeInDown" data-wow-duration="4s" >
+
+    <div id="menu-bar" class="fas fa-bars"></div>
+
+    <a href="#" class="logo"><img src="images/logo.gif" alt="logo"></a>
+
+    <nav class="navbar">
+        <a href="#home">home</a>
+        <a href="#book">book</a>
+        <a href="#packages">packages</a>
+        <a href="#services">services</a>
+        <a href="#gallery">gallery</a>
+        <a href="#review">review</a>
+        <a href="#contact">contact</a>
+    </nav>
+
+    <div class="icons">
+        <i class="fas fa-search" id="search-btn"></i>
+        <i class="fas fa-user" id="login-btn"></i>
+    </div>
+
+    <form action="" class="search-bar-container">
+        <input type="search" id="search-bar" placeholder="search here...">
+        <label for="search-bar" class="fas fa-search"></label>
+    </form>
+
+</header>
+
+<!-- header section ends -->
+
+<!-- login form container  -->
+
+<div class="login-form-container">
+
+    <i class="fas fa-times" id="form-close"></i>
+
+    <form action="">
+        <h3>login</h3>
+        <input type="email" class="box" placeholder="enter your email">
+        <input type="password" class="box" placeholder="enter your password">
+        <input type="submit" value="login now" class="btn">
+        <input type="checkbox" id="remember">
+        <label for="remember">remember me</label>
+        <p>forget password? <a href="#">click here</a></p>
+        <p>don't have and account? <a href="#">register now</a></p>
+    </form>
+
+</div>
+
+<!-- home section starts  -->
+
+<section class="home"  id="home">
+
+    <div class="content wow fadeInUp"data-wow-duration="4s">
+        <h3>Bright your future with <span>travels</span></h3>
+        <p>dicover new places with us, adventure awaits</p>
+        <a href="#" class="btn">discover more</a>
+    </div>
+
+    <div class="controls">
+        <span class="vid-btn active" data-src="images/vid-1.mp4"></span>
+        <span class="vid-btn" data-src="images/vid-2.mp4"></span>
+        <span class="vid-btn" data-src="images/vid-3.mp4"></span>
+        <span class="vid-btn" data-src="images/vid-4.mp4"></span>
+        <span class="vid-btn" data-src="images/vid-5.mp4"></span>
+    </div>
+
+    <div class="video-container">
+        <video src="images/vid-1.mp4" id="video-slider" loop autoplay muted></video>
+    </div>
+
+</section>
+
+<!-- home section ends -->
+
+<!-- book section starts  -->
+
+<section class="book wow fadeInUp" data-wow-duration="4s" id="book" >
+
+    <h1 class="heading">
+        <span>b</span>
+        <span>o</span>
+        <span>o</span>
+        <span>k</span>
+        <span class="space"></span>
+        <span>n</span>
+        <span>o</span>
+        <span>w</span>
+    </h1>
+
+    <div class="row">
+
+        <div class="image " data-aos="fade-right"
+        data-aos="fade-right"
+        data-aos-offset="10"
+        data-aos-duration="500">
+            <img src="images/book-img.svg" alt="">
+        </div>
+
+        <form action="" data-aos="fade-up"data-aos-offset="40"
+        data-aos-offset="10"
+        data-aos-duration="600">
+            <div class="inputBox">
+                <h3>where to</h3>
+                <input type="text" placeholder="place name">
+            </div>
+            <div class="inputBox">
+                <h3>how many</h3>
+                <input type="number" placeholder="number of guests">
+            </div>
+            <div class="inputBox">
+                <h3>arrivals</h3>
+                <input type="date">
+            </div>
+            <div class="inputBox">
+                <h3>leaving</h3>
+                <input type="date">
+            </div>
+            <input type="submit" class="btn btn-submit" value="book now">
+        </form>
+
+    </div>
+
+</section>
+
+<!-- book section ends -->
+
+<!-- packages section starts  -->
+
+<section class="packages" id="packages">
+
+    <h1 class="heading wow fadeIn">
+        <span>T</span>
+        <span>R</span>
+        <span>A</span>
+        <span>V</span>
+        <span>E</span>
+        <span>L</span>
+        <span>S</span>
+    </h1>
+
+    <h1>Natural Attraction</h1>
+
+    <div class="box-container owl-carousel first_carousel">
+
+        <div class="box wow fadeInUp" data-wow-duration="2s">
+            <a href="https://media.gettyimages.com/id/1580727468/photo/river-at-tirthan-valley-himachal-pradesh-india.jpg?s=612x612&w=0&k=20&c=B2Pff8YZfMmiqHMt5KPcuvSj43NyAKcmNbe4wKagUo8=" data-lightbox="image-1" data-title="Kullu Manali"><img src="https://media.gettyimages.com/id/1580727468/photo/river-at-tirthan-valley-himachal-pradesh-india.jpg?s=612x612&w=0&k=20&c=B2Pff8YZfMmiqHMt5KPcuvSj43NyAKcmNbe4wKagUo8=" alt="image"></a>
+            <div class="content">
+                <h3> <i class="fas fa-map-marker-alt"></i> Kullu Manali</h3>
+                <p>The City of Ice and Hikers</p>
+                <div class="stars">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="far fa-star"></i>
+                </div>
+                <div class="Info"> Information </div>
+                <a href="#" class="btn">Read More</a>
+            </div>
+        </div>
+
+        <div class="box wow fadeInUp" data-wow-duration="2s">
+            <a href="https://images.unsplash.com/photo-1706186799964-5c4549ca7c54?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8N3x8dmFyYW5hc2klMjBnaGF0fGVufDB8fDB8fHww" data-lightbox="image-1" data-title="Varanasi Ghats"><img src="https://images.unsplash.com/photo-1706186799964-5c4549ca7c54?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8N3x8dmFyYW5hc2klMjBnaGF0fGVufDB8fDB8fHww" alt="image"></a>
+            <div class="content">
+                <h3> <i class="fas fa-map-marker-alt"></i> Varanasi Ghat </h3>
+                <p>steps leading to the river</p>
+                <div class="stars">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="far fa-star"></i>
+                </div>
+                <div class="Info"> Information </div>
+                <a href="#" class="btn">Read More</a>
+            </div>
+        </div>
+
+        <div class="box wow fadeInUp" data-wow-duration="2s">
+            <a href="https://media.gettyimages.com/id/498908095/photo/unverified-content-the-first-leg-of-the-journey-to-the-valley-of-flowers-nation-park-this.jpg?s=612x612&w=0&k=20&c=lxM14nhhJ6x7CbbztrrlTq__IP4MBRaGS91u00gttCY=" data-lightbox="image-3" data-title="uttarakhand"><img src="https://media.gettyimages.com/id/498908095/photo/unverified-content-the-first-leg-of-the-journey-to-the-valley-of-flowers-nation-park-this.jpg?s=612x612&w=0&k=20&c=lxM14nhhJ6x7CbbztrrlTq__IP4MBRaGS91u00gttCY=" alt="image"></a>
+            <div class="content">
+                <h3> <i class="fas fa-map-marker-alt"></i> uttarakhand </h3>
+                <p>The Vally Of Flower</p>
+                <div class="stars">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="far fa-star"></i>
+                </div>
+                <div class="Info"> Information </div>
+                <a href="#" class="btn">Read More</a>
+            </div>
+        </div>
+
+        <div class="box wow fadeInUp" data-wow-duration="2s">
+            <a href="https://t3.ftcdn.net/jpg/02/03/90/56/240_F_203905676_bPNYZNtEgaNa8ASYasDlKihEqZxHHqVj.jpg" data-lightbox="image-4" data-title="Havelock Island"><img src="https://t3.ftcdn.net/jpg/02/03/90/56/240_F_203905676_bPNYZNtEgaNa8ASYasDlKihEqZxHHqVj.jpg" alt="image"></a>
+            <div class="content">
+                <h3> <i class="fas fa-map-marker-alt"></i> Havelock Island </h3>
+                <p>Andaman Ka Khoj (Andaman's Gem)
+                </p>
+                <div class="stars">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="far fa-star"></i>
+                </div>
+                <div class="Info"> Information </div>
+                <a href="#" class="btn">Read More</a>
+            </div>
+        </div>
+
+    </div>
+
+    <section class="packages" id="packages">
+
+        <h1 class="heading wow fadeIn">
+            <span>T</span>
+            <span>R</span>
+            <span>A</span>
+            <span>V</span>
+            <span>E</span>
+            <span>L</span>
+            <span>S</span>
+        </h1>
+    
+        <h1>Cultural</h1>
+    
+        <div class="box-container owl-carousel first_carousel">
+    
+            <div class="box wow fadeInUp" data-wow-duration="2s">
+                <a href="https://media.istockphoto.com/id/478673422/photo/golden-temple-amritsar.jpg?s=612x612&w=0&k=20&c=LvdukkiiqHZmQxOTjf9UPGHcWldxaFLIZc8k2FEFxfM=" data-lightbox="image-1" data-title="Amristar"><img src="https://media.istockphoto.com/id/478673422/photo/golden-temple-amritsar.jpg?s=612x612&w=0&k=20&c=LvdukkiiqHZmQxOTjf9UPGHcWldxaFLIZc8k2FEFxfM=" alt="image"></a>
+                <div class="content">
+                    <h3> <i class="fas fa-map-marker-alt"></i> Amristar </h3>
+                    <p>The Golden City Of Punjab</p>
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="far fa-star"></i>
+                    </div>
+                    <div class="Info"> Information </div>
+                    <a href="#" class="btn">Read More</a>
+                </div>
+            </div>
+    
+            <div class="box wow fadeInUp" data-wow-duration="2s">
+                <a href="https://images.pexels.com/photos/3370598/pexels-photo-3370598.jpeg?auto=compress&cs=tinysrgb&w=600" data-lightbox="image-1" data-title="Kerela"><img src="https://images.pexels.com/photos/3370598/pexels-photo-3370598.jpeg?auto=compress&cs=tinysrgb&w=600" alt="image"></a>
+                <div class="content">
+                    <h3> <i class="fas fa-map-marker-alt"></i> Kerela </h3>
+                    <p>The Gods of Own Country</p>
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="far fa-star"></i>
+                    </div>
+                    <div class="Info"> Information </div>
+                    <a href="#" class="btn">Read More</a>
+                </div>
+            </div>
+    
+            <div class="box wow fadeInUp" data-wow-duration="2s">
+                <a href="https://cdn.pixabay.com/photo/2017/06/12/08/29/victoria-memorial-2394784_640.jpg" data-lightbox="image-3" data-title="Kolkata"><img src="https://cdn.pixabay.com/photo/2017/06/12/08/29/victoria-memorial-2394784_640.jpg" alt="image"></a>
+                <div class="content">
+                    <h3> <i class="fas fa-map-marker-alt"></i> Kolkata </h3>
+                    <p>The City Of Joy</p>
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="far fa-star"></i>
+                    </div>
+                    <div class="Info"> Information </div>
+                    <a href="#" class="btn">Read More</a>
+                </div>
+            </div>
+    
+            <div class="box wow fadeInUp" data-wow-duration="2s">
+                <a href="https://c1.wallpaperflare.com/preview/227/438/522/rann-utsav-2017-18-kutch-rann-utsav-rann-utsav-online.jpg" data-lightbox="image-4" data-title="Rann Of Katch"><img src="https://c1.wallpaperflare.com/preview/227/438/522/rann-utsav-2017-18-kutch-rann-utsav-rann-utsav-online.jpg" alt="image"></a>
+                <div class="content">
+                    <h3> <i class="fas fa-map-marker-alt"></i> Rann Of Katch </h3>
+                    <p>The Land of White Desert</p>
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="far fa-star"></i>
+                    </div>
+                    <div class="Info"> Information </div>
+                    <a href="#" class="btn">Read More</a>
+                </div>
+            </div>
+    
+        </div>
+
+    <!-- section item start  -->
+     <h1>Historical</h1>
+    <div class="box-container secound_carousel owl-carousel ">
+        <div class="box wow fadeInUp" data-wow-duration="2s">
+            <a href="https://media.gettyimages.com/id/535163566/photo/pratapgad-fort-situated-in-sahyadri-mountain-range-in-the-western-ghats-in-mahabaleshwar.jpg?s=612x612&w=0&k=20&c=tJFMcH-eqsMNF4aVN4GiQiP6EXWvKEARRJQPxC9jf8s=" data-lightbox="image-1" data-title="Pratapgad and Raigad"><img src="https://media.gettyimages.com/id/535163566/photo/pratapgad-fort-situated-in-sahyadri-mountain-range-in-the-western-ghats-in-mahabaleshwar.jpg?s=612x612&w=0&k=20&c=tJFMcH-eqsMNF4aVN4GiQiP6EXWvKEARRJQPxC9jf8s=" alt="image"></a>
+            <div class="content">
+                <h3> <i class="fas fa-map-marker-alt"></i> Pratapgad and Raigad </h3>
+                <p>The Saviour of Maratha Heritage</p>
+                <div class="stars">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="far fa-star"></i>
+                </div>
+                <div class="Info"> Information </div>
+                <a href="#" class="btn">Read More</a>
+            </div>
+        </div>
+
+        <div class="box wow fadeInUp" data-wow-duration="2s">
+            <a href="https://media.gettyimages.com/id/1216266283/photo/the-kailasa-temple-is-one-of-the-largest-rock-cut-ancient-hindu-temples-and-is-one-of-the-34.jpg?s=612x612&w=0&k=20&c=lTh75OUJ7rGgCB8MvGkq8W89HZiDmMuTIBXmkEk1TFc=" data-lightbox="image-3" data-title="Ajanta Caves"><img src="https://media.gettyimages.com/id/1216266283/photo/the-kailasa-temple-is-one-of-the-largest-rock-cut-ancient-hindu-temples-and-is-one-of-the-34.jpg?s=612x612&w=0&k=20&c=lTh75OUJ7rGgCB8MvGkq8W89HZiDmMuTIBXmkEk1TFc=" alt="image"></a>
+            <div class="content">
+                <h3> <i class="fas fa-map-marker-alt"></i> Ajanta Cave </h3>
+                <p>Rock-Cave Buddiest Cave Temple</p>
+                <div class="stars">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="far fa-star"></i>
+                </div>
+                <div class="Info"> Information </div>
+                <a href="#" class="btn">Read More</a>
+            </div>
+        </div>
+
+        <div class="box wow fadeInUp" data-wow-duration="2s">
+            <a href="https://media.gettyimages.com/id/1084972120/photo/amer-fort-at-sunset-in-jaipur-india.jpg?s=612x612&w=0&k=20&c=fj2ZNorkDkcnvyMfMKk6ZT4-Xmrnk648B6LUajpulII=" data-lightbox="image-4" data-title="Rajastan"><img src="https://media.gettyimages.com/id/1084972120/photo/amer-fort-at-sunset-in-jaipur-india.jpg?s=612x612&w=0&k=20&c=fj2ZNorkDkcnvyMfMKk6ZT4-Xmrnk648B6LUajpulII=" alt="image"></a>
+            <div class="content">
+                <h3> <i class="fas fa-map-marker-alt"></i> Rajastan </h3>
+                <p>The Land Of Rajput</p>
+                <div class="stars">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="far fa-star"></i>
+                </div>
+                <div class="Info"> Information </div>
+                <a href="#" class="btn">Read More</a>
+            </div>
+        </div>
+    </div>
+
+</section>
+
+<!-- packages section ends -->
+
+<!-- services section starts  -->
+
+<section class="services" id="services">
+
+    <h1 class="heading wow fadeIn">
+        <span>s</span>
+        <span>e</span>
+        <span>r</span>
+        <span>v</span>
+        <span>i</span>
+        <span>c</span>
+        <span>e</span>
+        <span>s</span>
+    </h1>
+
+    <div class="box-container">
+
+        <div class="box wow fadeInUp" data-wow-duration="2s">
+            <i class="fas fa-hotel"></i>
+            <h3>affordable hotels</h3>
+            <p>Enjoy comfortable stays at affordable prices with warm hospitality and essential amenities. Our cozy rooms and convenient location make us the perfect choice for travelers. Relax and recharge with us, your home away from home.</p>
+            <a href="Tour-and-travel-website-main\Tour-and-travel-website-main\hotel.html" class="btn btn-primary btn-shadow">Hotel</a>
+        </div>
+
+        <div class="box wow fadeInUp" data-wow-duration="2s">
+            <i class="fas fa-utensils"></i>
+            <h3>food and drinks</h3>
+            <p> Savor delicious cuisine at our on-site restaurant, offering a range of local and international dishes at affordable prices. Quench your thirst with refreshing cocktails and beverages at our cozy bar. Indulge in our signature room service.
+                </p>
+                <a href="Tour-and-travel-website-main\Tour-and-travel-website-main\food.html" class="btn btn-primary btn-shadow">Hotel</a>
+            </div>
+
+        <div class="box wow fadeInUp" data-wow-duration="2s">
+            <i class="fas fa-bullhorn"></i>
+            <h3>safty guide</h3>
+            <p>Your safety is our top priority. Enjoy a secure stay with our 24/7 security personnel, CCTV surveillance, and electronic door locks. Our hotel also features smoke detectors, fire alarms, and emergency exit routes for your peace.
+            </p>
+            <a href="https://www.humansecurity.com/" class="btn btn-primary btn-shadow">Safty</a>
+        </div>
+
+        <div class="box wow fadeInUp" data-wow-duration="2s">
+            <i class="fas fa-globe-asia"></i>
+            <h3>around the world</h3>
+            <p>Enjoy comfortable stays at affordable prices with warm hospitality and essential amenities. Our cozy rooms and convenient location make us the perfect choice for travelers. Relax and recharge with us, your home away from home
+            </p>
+            <a href="https://www.worldtravelguide.net/" class="btn btn-primary btn-shadow">World</a>
+        </div>
+
+        <div class="box wow fadeInUp" data-wow-duration="2s">
+            <i class="fas fa-plane"></i>
+            <h3>fastest travel</h3>
+            <p>Travel with ease! Our hotel offers quick access to international airports, just 10 minutes away, as well as proximity to major train stations and bus terminals. Enjoy convenient location near highways and expressways, plus speedy.
+            </p>
+            <a href="https://www.worldtrips.com/resources/best-travel-websites" class="btn btn-primary btn-shadow">Fastest Travel</a>
+        </div>
+
+        <div class="box wow fadeInUp" data-wow-duration="2s">
+            <i class="fas fa-hiking"></i>
+            <h3>Adventures</h3>
+            <p>Embark on an unforgettable journey! Our hotel is your perfect launchpad for adventure, with proximity to thrilling outdoor activities, vibrant city attractions, and scenic tours. Explore iconic landmarks, try local cuisine, and enjoy.
+            </p>
+            <a href="https://www.adventure.travel/" class="btn btn-primary btn-shadow">Adventure</a>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- services section ends -->
+
+<!-- gallery section starts  -->
+
+<section class="gallery" id="gallery">
+
+    <h1 class="heading wow fadeIn">
+        <span>g</span>
+        <span>a</span>
+        <span>l</span>
+        <span>l</span>
+        <span>e</span>
+        <span>r</span>
+        <span>y</span>
+    </h1>
+
+    <div class="box-container">
+
+        <div class="box wow fadeInUp"data-wow-duration="2s"  >
+            <img src="https://images.unsplash.com/photo-1712388429936-2abc7144083f?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8bWFuYWxpfGVufDB8fDB8fHww" alt="">
+            <div class="content">
+                <h3>Kullu Manali</h3>
+                <p>Unwind in Kullu Manali, the ultimate Himalayan getaway.</p>
+                <a href="#" class="btn">see more</a>
+            </div>
+        </div>
+        <div class="box wow fadeInUp"data-wow-duration="2s">
+            <img src="https://plus.unsplash.com/premium_photo-1697730398251-40cd8dc57e0b?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8dXR0YXJha2hhbmQlMjBpbmRpYXxlbnwwfHwwfHx8MA%3D%3D" alt="">
+            <div class="content">
+                <h3>Uttarakhand</h3>
+                <p>Explore Uttarakhand, the Land of Gods, where nature's beauty meets spiritual serenity</p>
+                <a href="#" class="btn">see more</a>
+            </div>
+        </div>
+        <div class="box wow fadeInUp"data-wow-duration="2s">
+            <img src="https://media.gettyimages.com/id/510419596/photo/coastal-landscape-from-havelock-andaman-and-nicobar-islands.jpg?s=612x612&w=0&k=20&c=OyuBKzPiDwLOu_pmUW1weJ8O4lnNPdBUw5UYppEkcTY=" alt="">
+            <div class="content">
+                <h3>Havlock Island</h3>
+                <p>Experience the ultimate island getaway at Havelock Island, nature's paradise.</p>
+                <a href="#" class="btn">see more</a>
+            </div>
+        </div>
+        <div class="box wow fadeInUp"data-wow-duration="2s">
+            <img src="https://media.istockphoto.com/id/951823988/photo/india.webp?a=1&b=1&s=612x612&w=0&k=20&c=PFmS1oh7f2gYEhgTv9qVzoVWq-wbAFyj8vWWIF9yvJE=" alt="">
+            <div class="content">
+                <h3>Varanasi Ghat</h3>
+                <p>Varanasi Ghats: a gateway to Moksha, liberation from life's cycle.</p>
+                <a href="#" class="btn">see more</a>
+            </div>
+        </div>
+        <div class="box wow fadeInUp"data-wow-duration="2s">
+            <img src="https://media.gettyimages.com/id/466429163/photo/victoria-memorial-kolkata.jpg?s=612x612&w=0&k=20&c=7EOT83szIzbBexXqFQgQtjPunfgq_rhPHfV3T-iyx1w=" alt="">
+            <div class="content">
+                <h3>kolkata</h3>
+                <p> India's cultural capital, where tradition meets modernity</p>
+                <a href="#" class="btn">see more</a>
+            </div>
+        </div>
+        <div class="box wow fadeInUp"data-wow-duration="2s">
+            <img src="https://media.istockphoto.com/id/1128240818/photo/camel-ride.jpg?s=612x612&w=0&k=20&c=2etGzBb1PUZY_Eh-rC5DiihtiRAdOGn6rixFf-7Sa-g=" alt="">
+            <div class="content">
+                <h3>Rann Of Katch</h3>
+                <p>Experience the breathtaking Rann of Kutch, India's stunning salt desert</p>
+                <a href="#" class="btn">see more</a>
+            </div>
+        </div>
+        <div class="box wow fadeInUp"data-wow-duration="2s">
+            <img src="https://cdn.pixabay.com/photo/2018/01/15/10/41/amritsar-3083693_1280.jpg" alt="">
+            <div class="content">
+                <h3>Amristar</h3>
+                <p> the spiritual hub of Sikhism, home to the revered Golden Temple.</p>
+                <a href="#" class="btn">see more</a>
+            </div>
+        </div>
+        <div class="box wow fadeInUp"data-wow-duration="2s">
+            <img src="https://media.istockphoto.com/id/1246366598/photo/a-scenic-view-of-boats-under-a-blue-sky-in-backwaters-situated-in-allepey-town-located-in.jpg?s=612x612&w=0&k=20&c=YBv_3nP-6YjvN9JRhaNsBmq8ke4azCgvGLS5h3r9jSk=" alt="">
+            <div class="content">
+                <h3>Kerela</h3>
+                <p>LKerala: God's Own Country, where lush greenery meets serene backwaters.</p>
+                <a href="#" class="btn">see more</a>
+            </div>
+        </div>
+        <div class="box wow fadeInUp"data-wow-duration="2s">
+            <img src="https://plus.unsplash.com/premium_photo-1661963050879-c6abd84f0261?fm=jpg&q=60&w=3000&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8OXx8cmFqYXN0aGFufGVufDB8fDB8fHww" alt="">
+            <div class="content">
+                <h3>Rajastan</h3>
+                <p>Rajasthan: Land of Kings, where regal splendor meets majestic architecture</p>
+                <a href="#" class="btn">see more</a>
+            </div>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- gallery section ends -->
+
+<!-- review section starts  -->
+
+<section class="review" id="review">
+
+    <h1 class="heading">
+        <span>r</span>
+        <span>e</span>
+        <span>v</span>
+        <span>i</span>
+        <span>e</span>
+        <span>w</span>
+    </h1>
+
+    <div class="swiper-container review-slider">
+
+        <div class="swiper-wrapper">
+
+            <div class="swiper-slide">
+                <div class="box">
+                    <img src="images/pic1.png" alt="">
+                    <h3>MD Mamun Hossain</h3>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Ipsa adipisci quisquam sunt nesciunt fugiat odit minus illum asperiores dolorum enim sint quod ipsam distinctio molestias consectetur ducimus beatae, reprehenderit exercitationem!</p>
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="far fa-star"></i>
+                    </div>
+                </div>
+            </div>
+            <div class="swiper-slide">
+                <div class="box">
+                    <img src="images/pic2.png" alt="">
+                    <h3>Jonson Rew</h3>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Ipsa adipisci quisquam sunt nesciunt fugiat odit minus illum asperiores dolorum enim sint quod ipsam distinctio molestias consectetur ducimus beatae, reprehenderit exercitationem!</p>
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="far fa-star"></i>
+                    </div>
+                </div>
+            </div>
+            <div class="swiper-slide">
+                <div class="box">
+                    <img src="images/pic3.png" alt="">
+                    <h3>Adiba Gaw</h3>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Ipsa adipisci quisquam sunt nesciunt fugiat odit minus illum asperiores dolorum enim sint quod ipsam distinctio molestias consectetur ducimus beatae, reprehenderit exercitationem!</p>
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="far fa-star"></i>
+                    </div>
+                </div>
+            </div>
+            <div class="swiper-slide">
+                <div class="box">
+                    <img src="images/pic4.png" alt="">
+                    <h3>MD Mamun Hossain</h3>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Ipsa adipisci quisquam sunt nesciunt fugiat odit minus illum asperiores dolorum enim sint quod ipsam distinctio molestias consectetur ducimus beatae, reprehenderit exercitationem!</p>
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="far fa-star"></i>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- review section ends -->
+
+<!-- contact section starts  -->
+
+<section class="contact" id="contact">
+    
+    <h1 class="heading">
+        <span>c</span>
+        <span>o</span>
+        <span>n</span>
+        <span>t</span>
+        <span>a</span>
+        <span>c</span>
+        <span>t</span>
+    </h1>
+
+    <div class="row">
+
+        <div class="image">
+            <img src="images/contact-img.svg" alt="">
+        </div>
+
+        <form action="">
+            <div class="inputBox">
+                <input type="text" placeholder="name">
+                <input type="email" placeholder="email">
+            </div>
+            <div class="inputBox">
+                <input type="number" placeholder="number">
+                <input type="text" placeholder="subject">
+            </div>
+            <textarea placeholder="message" name="" id="" cols="30" rows="10"></textarea>
+            <input type="submit" class="btn btn-submit" value="send message">
+        </form>
+
+    </div>
+    
+</section>
+
+<!-- contact section ends -->
+
+<!-- brand section  -->
+<section class="brand-container">
+
+    <div class="swiper-container brand-slider">
+        <div class="swiper-wrapper">
+            <div class="swiper-slide"><img src="images/1.jpg" alt=""></div>
+            <div class="swiper-slide"><img src="images/2.jpg" alt=""></div>
+            <div class="swiper-slide"><img src="images/3.jpg" alt=""></div>
+            <div class="swiper-slide"><img src="images/4.jpg" alt=""></div>
+            <div class="swiper-slide"><img src="images/5.jpg" alt=""></div>
+            <div class="swiper-slide"><img src="images/6.jpg" alt=""></div>
+        </div>
+    </div>
+
+</section>
+
+
+<!-- footer section  -->
+
+<!-- footer section -->
+<section class="footer">
+
+    <div class="box-container">
+
+        <div class="box">
+            <h3>About Us</h3>
+            <p>Discover new horizons with me. As a travel aficionado, I reveal hidden gems, unexpected delights, and timeless treasures from around the globe.</p>
+        </div>
+        
+        <div class="box">
+            <h3>Branch Locations</h3>
+            <a href="#">India</a>
+            <a href="#">USA</a>
+            <a href="#">Japan</a>
+            <a href="#">France</a>
+        </div>
+        
+        <div class="box">
+            <h3>Quick Links</h3>
+            <a href="#">Home</a>
+            <a href="#">Book</a>
+            <a href="#">Packages</a>
+            <a href="#">Services</a>
+            <a href="#">Gallery</a>
+            <a href="#">Review</a>
+            <a href="#">Contact</a>
+        </div>
+        
+        <div class="box">
+            <h3>Follow Us</h3>
+            <a href="https://web.facebook.com/mamun3399" target="_blank"> <i class="fab fa-facebook-f"></i> Facebook</a>
+            <a href="#"> <i class="fab fa-instagram"></i> Instagram</a>
+            <a href="https://twitter.com/tmnewsbd24" target="_blank"> <i class="fab fa-twitter"></i> Twitter</a>
+            <a href="https://www.linkedin.com/in/md-mamun-hossain-239451193/" target="_blank"> <i class="fab fa-linkedin"></i> LinkedIn</a>
+        </div>
+
+    </div>
+
+    <h1 class="credit"> Created by <span>Solar Nexous</span> | All Rights Reserved! </h1>
+
+</section>
+
+<!-- top to bottom scrolling  -->
+<div id="totopscroller"></div>
+<!-- preloader  -->
+<div class="fakeLoader"></div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- jaquery cdn  -->
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
+<!-- swiper-bundle.min.js -->
+<script src="https://unpkg.com/swiper/swiper-bundle.min.js"></script>
+<!-- wow js -->
+<script src="js/wow.min.js"></script>
+<!-- lightbox.js -->
+<script src="js/lightbox.js"></script>
+<!-- owl.carousel.min.js -->
+<script src="js/owl.carousel.min.js"></script>
+<!-- top to bottom  -->
+<script src="js/jquery.totop.js"></script>
+<script src="js/fakeLoader.min.js"></script>
+<!-- scroling aos js  -->
+<script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+
+<!-- custom js file link  -->
+<script src="js/script.js"></script>
+<script>
+    // owl carousel
+    $('.first_carousel').owlCarousel({
+    autoplay:true,
+    margin:10,
+    smartSpeed: 1000,
+    nav:true,
+    responsiveClass:true,
+
+    responsive:{
+        0:{
+            items:1,
+            nav:true
+           
+        },
+        600:{
+            items:2,
+            nav:false
+        },
+        1000:{
+            items:3,
+            nav:false,
+            loop:true,
+          
+        }
+    }
+})
+
+// secound carousel 
+ // owl carousel
+ $('.secound_carousel').owlCarousel({
+    autoplay:true,
+    rtl:true,
+    nav:true,
+    margin:10,
+    responsiveClass:true,
+    smartSpeed: 1000,
+    responsive:{
+        0:{
+            items:1,
+            nav:true
+           
+        },
+        600:{
+            items:2,
+            nav:false
+        },
+        1000:{
+            items:3,
+            nav:true,
+            loop:true,
+          
+        }
+    }
+})
+
+// top ot bottom 
+$(function(){
+$('#totopscroller').totopscroller({
+link:'http://127.0.0.1:5500/index.html#' // show a link button
+});
+})
+
+// wow js 
+new WOW().init();
+
+// preloader
+$.fakeLoader();
+
+// aos scrolling  
+AOS.init();
+  //  water Remote Playback
+    $('.water').ripples({
+
+      // Image Url
+      imageUrl: null,
+
+      // The width and height of the WebGL texture to render to. 
+      // The larger this value, the smoother the rendering and the slower the ripples will propagate.
+      resolution: 256,
+
+      // The size (in pixels) of the drop that results by clicking or moving the mouse over the canvas.
+      dropRadius: 20,
+
+      // Basically the amount of refraction caused by a ripple. 
+      // 0 means there is no refraction.
+      perturbance: 0.04,
+
+      // Whether mouse clicks and mouse movement triggers the effect.
+      interactive: true,
+
+      // The crossOrigin attribute to use for the affected image. 
+      crossOrigin: ''
+    });
+   
+</script>
+
+</body>
+</html>
